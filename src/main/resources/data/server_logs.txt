@@ -1,0 +1,4 @@
+[INFO] 2023-10-01 10:00:01|User:102|Play:Movie_A|Dur:120
+[ERROR] 2023-10-01 10:05:00|User:999|Code:503|Msg:Service Unavailable
+WARN >> 2023-10-01 10:06:xx >> Disk usage high
+[INFO] 2023-10-01 10:10:05|User:105|Play:Movie_B|Dur:??
