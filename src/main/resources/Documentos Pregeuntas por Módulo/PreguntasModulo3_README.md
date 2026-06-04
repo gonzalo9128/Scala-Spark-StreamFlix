@@ -1,7 +1,7 @@
 1. ● Explicar el "Physical Plan" (enrichedDF.explain()) y señalar dónde
     aparece BroadcastHashJoin. 
 
-    Cuando se ejecuta enrichedDF.explain() se muestra el Physical Plan donde con esta lineae "BroadcastHashJoin [cast(movie_id as bigint)], [id], Inner, BuildRight", 
+    Cuando se ejecuta enrichedDF.explain() se muestra el Physical Plan donde con esta lineae "BroadcastHashJoin[cast(movie_id as bigint)], [id], Inner, BuildRight", 
     spark está usando un broadcast hash join, el buildRight es que la tabla de la derecha se envia a todos los ejecutores. Y luego con BroadcastExchange se envia a todos los ejecutores.
 
 
@@ -15,7 +15,7 @@
 3. ● Esta sería la tabla ordenada por horas totales de visualización.
 
    +--------+-------------+
-   |  genre |total_minutos|
+   | genre | total_minutos|
    +--------+-------------+
    |  Action|          480|
    |   Drama|          355|

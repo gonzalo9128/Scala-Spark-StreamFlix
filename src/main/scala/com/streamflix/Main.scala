@@ -15,6 +15,8 @@ object Main {
       case "1" => Modulo1Processor.run(spark)
       case "2" => Modulo2Processor.run(spark)
       case "3" => Modulo3Processor.run(spark)
+      case "4" => Modulo4Processor.run(spark)
+      case "5" => Modulo5Processor.run(spark)
       case "all" =>
         Modulo1Processor.run(spark)
         Modulo2Processor.run(spark)
